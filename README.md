@@ -35,6 +35,8 @@ I lead a two-person team at ETA and work on the application, database, and Linux
 
 ### Product engineering
 
+**[Nightloch](https://nightloch.com/)** is accountability software for someone who has chosen to stop looking at pornography. Filters and screenshot apps can be stepped around, so it tells the person’s partners when that happens: Tor or hidden windows on a Mac, or any app installed or removed on an Android phone. It never captures the screen. I compared six commercial products, and none documents detecting Tor or hidden windows on a Mac. Built with Swift, Kotlin and Cloudflare Workers. [Code](https://github.com/JacobStephens2/nightloch) · [Why it only reports](https://github.com/JacobStephens2/nightloch/blob/main/docs/adr/0001-report-only-silence-is-a-report.md)
+
 **[Codex: Card-Time Strategy](https://codex.stephens.page/)** is my unofficial browser adaptation of David Sirlin’s game. One rules engine powers offline solo play and online duels. While you choose cards for your deck, your opponent can start their turn. Once you commit, the game replays the moves you missed.
 
 - **[Game catalog](https://games.stephens.page/)** · Try [Copper Vale](https://games.stephens.page/copper-vale/), a 100-second duel over a power grid, or govern Philadelphia in [The Public City](https://publiccity.stephens.page/). The [catalog repo](https://github.com/JacobStephens2/games) includes shared TypeScript tools for seeded simulations and [scripted playtests](https://github.com/JacobStephens2/games/blob/main/research/2026-12-16-game-openings.md).
